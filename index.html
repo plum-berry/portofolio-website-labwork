@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Hello, I'm <span>Pranay Tuladhar</span></h1>
+
+                <h2>Computer Engineering Student</h2>
+
+                <p>
+                    Welcome to my personal portfolio.
+                    I am passionate about graphics programming, simulations
+                    and web design.
+                </p>
+
+                <a href="#contact" class="btn">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="photo.jpeg"
+                    alt="My profile photo">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+
+            <p>
+                Student interested in Graphics programming, simulations and 
+                visualizations.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2>My Skills</h2>
+
+            <div class="skills-container">
+                <article class="skill-card">
+                    <h3>HTML5</h3>
+                    <i class="devicon-html5-plain colored"></i>
+                    <p>Web page structure</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>CSS3</h3>
+            <i class="devicon-css3-plain colored"></i>
+                    <p>Web page styling</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>JavaScript</h3>
+            <i class="devicon-javascript-plain colored"></i>
+                    <p>Interactive websites</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Python</h3>
+            <i class="devicon-python-plain colored"></i>
+                    <p>Programming</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>C</h3>
+            <i class="devicon-c-original colored"></i>
+                    <p>Programming</p>
+                </article>
+                
+                <article class="skill-card">
+                    <h3>C++</h3>
+            <i class="devicon-cplusplus-plain colored"></i>
+                    <p>Programming</p>
+                </article>
+                
+                <article class="skill-card">
+                    <h3>OpenGL</h3>
+            <i class="devicon-opengl-plain colored"></i>
+                    <p>Graphics Programming</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Photoshop</h3>
+                    <i class="devicon-photoshop-plain"></i>
+                    <p>Photo Editing</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2>My Projects</h2>
+
+            <div class="projects-container">
+
+                <article class="project-card">
+                    <h1>Bird Flock Simulation</h1><br>
+                    <img src = "flock.png">
+                    <p>
+                       An Interactive Bird Flock simulation made using a custom graphics 
+                       using OpenGL and C++. 
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h1>Weather App</h1><br>
+                    <img src = "image.png">
+                    <p>
+                       A weather app made using python and flask. 
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h1>Break Out Game</h1><br>
+                    <img src="break.png">
+                    <p>
+                        A Classic Breakout Game made using custom graphics engine 
+                        with OpenGL and C++.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2>Contact Me</h2>
+            <p>Email: pranaytuladhar101@gmail.com</p>
+            <p>Phone: +977-9866290577</p>
+            <a href="mailto:pranaytuladhar101@gmail.com"
+               class="btn">
+                Send Email
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Your Name.
+            All Rights Reserved.
+        </p>
+    </footer>
+    <script src = "script.js"></script>
+</body>
+</html>

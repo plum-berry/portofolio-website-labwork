@@ -1,0 +1,276 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    color-scheme: dark; /* dark scrollbars and form controls */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #020402;
+    color: #ebebeb;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #004ba8;
+    padding: 15px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px #00000080;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ebebeb;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #ebebebb8;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ebebeb;
+    border-bottom-color:#ebebeb ;
+}
+
+/* Home Section */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 70px 8%;
+    gap: 40px;
+    min-height: 400px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+}
+
+.hero-content span {
+    color: #2563eb;
+}
+
+.hero-content h2 {
+    color: #fe812d; /* was #823038, too dark on a dark background */
+    margin: 10px 0;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.hero-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #2563eb;
+    box-shadow: 0 0 25px #fe812d42;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #004ba8; /* #172554 nearly vanished against the dark page */
+}
+
+/* Keyboard focus */
+a:focus-visible {
+    outline: 2px solid #fe812d;
+    outline-offset: 3px;
+}
+
+/* Common Section Styling */
+.section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 30px;
+    color: #2563eb; /* #004ba8 was hard to read on dark */
+    margin-bottom: 25px;
+}
+
+/* Skills Section - CSS Grid */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: #ebebeb17;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ebebeb17;
+    box-shadow: 0 3px 10px #fe812d42;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px #fe812d42;
+}
+
+.skill-card h3 {
+    color: #2563eb;
+}
+
+.skill-card i {
+    display: block;
+    margin: 12px 0;
+}
+
+.skill-card p {
+    color: #ebebebb8;
+}
+
+[class ^= "devicon"],[class *= " devicon-"]{
+    font-size: 3rem;
+}
+
+.devicon-opengl-plain{
+    font-size: 4rem;
+}
+/* Projects Section - CSS Grid */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: #ebebeb17;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ebebeb17;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+/* The HTML uses <h1> in project cards, so style that too */
+.project-card h1,
+.project-card h3 {
+    color: #2563eb;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.project-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #ebebebb8;
+}
+
+/* Footer */
+footer {
+    background-color: #004ba8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design - Tablet */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Responsive Design - Mobile */
+@media screen and (max-width: 480px) {
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-image img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 35px 5%;
+        background: slate;
+        margin: 10px;
+
+    }
+}
